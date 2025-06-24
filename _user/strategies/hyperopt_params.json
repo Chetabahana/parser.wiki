@@ -366,13 +366,6 @@
                 "default": "0.618",
                 "optimize": true
               },
-              "buy_rsi": {
-                "type": "IntParameter",
-                "low": 30,
-                "high": 60,
-                "default": 45,
-                "optimize": true
-              },
               "buy_slow_ema": {
                 "type": "CategoricalParameter",
                 "choices": [
@@ -417,6 +410,13 @@
                 "low": 0,
                 "high": 4,
                 "default": 2,
+                "optimize": true
+              },
+              "buy_rsi": {
+                "type": "IntParameter",
+                "low": 28,
+                "high": 58,
+                "default": 43,
                 "optimize": true
               }
             },
@@ -463,6 +463,13 @@
               }
             },
             "protection": {
+              "cooldown_lookback": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 4,
+                "default": 2,
+                "optimize": true
+              },
               "low_profit_trade_limit": {
                 "type": "IntParameter",
                 "low": 0,
@@ -504,13 +511,6 @@
               "use_stop_protection": {
                 "type": "BooleanParameter",
                 "default": true,
-                "optimize": true
-              },
-              "cooldown_lookback": {
-                "type": "IntParameter",
-                "low": 0,
-                "high": 4,
-                "default": 2,
                 "optimize": true
               }
             }
